@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Creator Profile - PitchMatch</title>
+    <style>
+        * {
+            font-family: 'DM Sans', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Sora', sans-serif;
+        }
+        
+        .header-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+        }
+        
+        .stat-card {
+            transition: all 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header Banner -->
+    <header class="h-48 header-gradient relative">
+        <a href="discovery.html" class="absolute top-6 left-6 bg-white/20 backdrop-blur-sm text-white px-4 py-2 rounded-xl font-semibold hover:bg-white/30 transition flex items-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            Back to Discovery
+        </a>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 -mt-20">
+        <!-- Profile Card -->
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-200 p-8 mb-8">
+            <!-- Avatar & Name Section -->
+            <div class="flex flex-col md:flex-row gap-6 mb-8">
+                <div class="w-32 h-32 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-3xl border-4 border-white shadow-lg flex items-center justify-center flex-shrink-0">
+                    <span class="text-5xl">💻</span>
+                </div>
+                
+                <div class="flex-1">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-4">
+                        <div>
+                            <h1 class="text-3xl font-bold font-display mb-2">Jordan Codes</h1>
+                            <p class="text-gray-600 text-lg mb-3">Tech Influencer | 12k Followers</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1.5 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold">YouTube</span>
+                                <span class="px-3 py-1.5 bg-purple-100 text-purple-700 rounded-full text-sm font-semibold">Instagram</span>
+                                <span class="px-3 py-1.5 bg-gray-900 text-white rounded-full text-sm font-semibold">Twitter</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <span class="bg-green-100 text-green-700 px-4 py-2 rounded-xl text-sm font-bold text-center">
+                                ✓ AVAILABLE
+                            </span>
+                            <button class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2.5 rounded-xl font-bold hover:shadow-lg transition-all">
+                                Contact Creator
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Bio -->
+                    <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                        <p class="text-gray-700 leading-relaxed">
+                            Full-stack developer and tech educator creating content about web development, productivity tools, and coding tutorials. Passionate about making tech accessible to everyone.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider my-8"></div>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <div class="stat-card bg-gradient-to-br from-indigo-50 to-purple-50 p-5 rounded-2xl text-center border border-indigo-100">
+                    <div class="text-3xl font-bold font-display text-indigo-600 mb-1">4.5%</div>
+                    <div class="text-xs text-gray-600 font-semibold uppercase tracking-wide">Engagement</div>
+                </div>
+                <div class="stat-card bg-gradient-to-br from-green-50 to-emerald-50 p-5 rounded-2xl text-center border border-green-100">
+                    <div class="text-3xl font-bold font-display text-green-600 mb-1">85%</div>
+                    <div class="text-xs text-gray-600 font-semibold uppercase tracking-wide">Response Rate</div>
+                </div>
+                <div class="stat-card bg-gradient-to-br from-amber-50 to-orange-50 p-5 rounded-2xl text-center border border-amber-100">
+                    <div class="text-3xl font-bold font-display text-amber-600 mb-1">$150</div>
+                    <div class="text-xs text-gray-600 font-semibold uppercase tracking-wide">Starting Price</div>
+                </div>
+                <div class="stat-card bg-gradient-to-br from-pink-50 to-rose-50 p-5 rounded-2xl text-center border border-pink-100">
+                    <div class="text-3xl font-bold font-display text-pink-600 mb-1">24</div>
+                    <div class="text-xs text-gray-600 font-semibold uppercase tracking-wide">Campaigns Done</div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider my-8"></div>
+
+            <!-- Audience Demographics -->
+            <div class="mb-8">
+                <h3 class="font-display font-bold text-xl mb-4">Audience Demographics</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <div class="text-sm text-gray-600 mb-2">Top Age Group</div>
+                        <div class="text-2xl font-bold text-gray-900">25-34</div>
+                        <div class="text-xs text-gray-500 mt-1">42% of audience</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <div class="text-sm text-gray-600 mb-2">Primary Location</div>
+                        <div class="text-2xl font-bold text-gray-900">🇺🇸 USA</div>
+                        <div class="text-xs text-gray-500 mt-1">68% of audience</div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-100">
+                        <div class="text-sm text-gray-600 mb-2">Gender Split</div>
+                        <div class="text-2xl font-bold text-gray-900">65% M</div>
+                        <div class="text-xs text-gray-500 mt-1">35% F, <1% Other</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider my-8"></div>
+
+            <!-- Content Niches -->
+            <div class="mb-8">
+                <h3 class="font-display font-bold text-xl mb-4">Content Categories</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-4 py-2 bg-blue-100 text-blue-700 rounded-xl font-semibold">Web Development</span>
+                    <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-xl font-semibold">Tech Reviews</span>
+                    <span class="px-4 py-2 bg-green-100 text-green-700 rounded-xl font-semibold">Productivity</span>
+                    <span class="px-4 py-2 bg-orange-100 text-orange-700 rounded-xl font-semibold">Coding Tutorials</span>
+                    <span class="px-4 py-2 bg-pink-100 text-pink-700 rounded-xl font-semibold">Software Tools</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Past Collaborations Section -->
+        <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8 mb-8">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="font-display font-bold text-2xl">Past Collaborations</h2>
+                <span class="text-sm text-gray-500">24 successful campaigns</span>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider mb-6"></div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
+                <div class="aspect-square bg-gradient-to-br from-blue-400 to-indigo-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">VS Code Extension</div>
+                            <div class="text-xs">Sponsored Review</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-purple-400 to-pink-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">Notion Templates</div>
+                            <div class="text-xs">Product Showcase</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-green-400 to-teal-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">Tech Startup</div>
+                            <div class="text-xs">App Demo</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-orange-400 to-red-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">Coding Course</div>
+                            <div class="text-xs">Partnership</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-pink-400 to-rose-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">Hardware Review</div>
+                            <div class="text-xs">Sponsored Content</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-cyan-400 to-blue-500 rounded-2xl relative overflow-hidden group cursor-pointer">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all flex items-center justify-center">
+                        <div class="opacity-0 group-hover:opacity-100 transition-all text-white text-center p-4">
+                            <div class="font-bold mb-1">SaaS Platform</div>
+                            <div class="text-xs">Tutorial Series</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="w-full py-3 border-2 border-gray-200 rounded-xl font-semibold text-gray-700 hover:border-indigo-600 hover:text-indigo-600 transition-all">
+                View All Projects
+            </button>
+        </div>
+
+        <!-- Reviews Section -->
+        <div class="bg-white rounded-2xl shadow-lg border border-gray-200 p-8 mb-8">
+            <h2 class="font-display font-bold text-2xl mb-6">Client Reviews</h2>
+            
+            <!-- Divider -->
+            <div class="divider mb-6"></div>
+
+            <div class="space-y-6">
+                <!-- Review 1 -->
+                <div class="bg-gray-50 rounded-xl p-5 border border-gray-100">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">TechStart Inc.</div>
+                            <div class="text-xs text-gray-500">2 weeks ago</div>
+                        </div>
+                        <div class="ml-auto flex gap-1">
+                            <span class="text-yellow-400">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        "Jordan was incredibly professional and delivered exactly what we needed. The content quality exceeded our expectations and the engagement was fantastic. Highly recommend!"
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-gray-50 rounded-xl p-5 border border-gray-100">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">DevTools Co.</div>
+                            <div class="text-xs text-gray-500">1 month ago</div>
+                        </div>
+                        <div class="ml-auto flex gap-1">
+                            <span class="text-yellow-400">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        "Great collaboration! Jordan understood our product perfectly and created authentic content that resonated with their audience. We saw a significant uptick in sign-ups."
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-gray-50 rounded-xl p-5 border border-gray-100">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-purple-400 to-pink-500 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">CodeAcademy Plus</div>
+                            <div class="text-xs text-gray-500">2 months ago</div>
+                        </div>
+                        <div class="ml-auto flex gap-1">
+                            <span class="text-yellow-400">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 text-sm leading-relaxed">
+                        "Outstanding work! Very responsive, creative, and delivered on time. The tutorial series was perfect for our audience. Will definitely work together again."
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <div class="text-center pb-12">
+            <a href="discovery.html" class="inline-flex items-center gap-2 text-indigo-600 font-semibold hover:underline">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+                Back to Discovery Feed
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-200 py-12 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="font-display font-black text-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+                PitchMatch
+            </div>
+            <p class="text-gray-600 text-sm">© 2024 PitchMatch. Empowering direct creator collaborations.</p>
+        </div>
+    </footer>
+</body>
+</html>

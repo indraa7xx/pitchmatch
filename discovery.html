@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <title>Discovery - PitchMatch</title>
+    <style>
+        * {
+            font-family: 'DM Sans', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Sora', sans-serif;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .badge-featured {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        }
+        
+        .engagement-badge {
+            background: linear-gradient(135deg, #10b981, #059669);
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50 backdrop-blur-sm bg-white/90">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="index.html" class="font-display text-2xl font-black bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
+                PitchMatch
+            </a>
+            <div class="flex items-center gap-8 text-sm font-medium">
+                <a href="discovery.html" class="text-indigo-600 font-bold border-b-2 border-indigo-600 pb-1">Discovery</a>
+                <a href="campaigns.html" class="text-gray-600 hover:text-indigo-600 transition">Campaigns</a>
+                <a href="community.html" class="text-gray-600 hover:text-indigo-600 transition">Community</a>
+                <a href="profile.html" class="flex items-center gap-2 text-gray-600 hover:text-indigo-600 transition">
+                    <div class="w-8 h-8 bg-gradient-to-br from-indigo-400 to-purple-500 rounded-full"></div>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <!-- Header Section -->
+        <div class="mb-10">
+            <h1 class="text-4xl font-bold font-display mb-3">Discovery Feed</h1>
+            <p class="text-gray-600 text-lg">Find the perfect creators for your next campaign</p>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider mb-10"></div>
+
+        <!-- Filter Section -->
+        <div class="bg-white rounded-2xl border border-gray-200 p-6 mb-8 shadow-sm">
+            <h3 class="font-semibold font-display mb-4 text-sm uppercase tracking-wide text-gray-700">Filter Creators</h3>
+            <div class="flex flex-wrap gap-3">
+                <button class="px-4 py-2 rounded-full bg-indigo-100 text-indigo-700 font-medium text-sm hover:bg-indigo-200 transition">
+                    All Categories
+                </button>
+                <button class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition">
+                    Tech
+                </button>
+                <button class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition">
+                    Lifestyle
+                </button>
+                <button class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition">
+                    Fashion
+                </button>
+                <button class="px-4 py-2 rounded-full bg-gray-100 text-gray-700 font-medium text-sm hover:bg-gray-200 transition">
+                    Food
+                </button>
+            </div>
+        </div>
+
+        <!-- Featured Creator Card -->
+        <div class="relative">
+            <div class="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 p-6 rounded-2xl shadow-xl mb-6 card-hover relative overflow-hidden">
+                <!-- Featured Badge -->
+                <div class="absolute top-4 right-4 badge-featured text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg flex items-center gap-1">
+                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                    </svg>
+                    FEATURED
+                </div>
+                
+                <div class="flex items-start gap-5">
+                    <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-2xl border-2 border-white/30 flex items-center justify-center">
+                        <span class="text-3xl">🎨</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="font-display font-bold text-white text-2xl mb-1">Lila Designs</h3>
+                        <p class="text-white/90 text-sm mb-4">Lifestyle & Decor</p>
+                        
+                        <!-- Stats Row -->
+                        <div class="flex gap-6 mb-6">
+                            <div class="text-white">
+                                <div class="text-2xl font-bold">32K</div>
+                                <div class="text-xs text-white/80">Followers</div>
+                            </div>
+                            <div class="h-12 w-px bg-white/30"></div>
+                            <div class="text-white">
+                                <div class="text-2xl font-bold">7.2%</div>
+                                <div class="text-xs text-white/80">Engagement</div>
+                            </div>
+                            <div class="h-12 w-px bg-white/30"></div>
+                            <div class="text-white">
+                                <div class="text-2xl font-bold">$250</div>
+                                <div class="text-xs text-white/80">Starting Price</div>
+                            </div>
+                        </div>
+                        
+                        <a href="profile.html" class="inline-block bg-white text-indigo-600 px-8 py-3 rounded-xl font-bold hover:bg-gray-50 transition shadow-lg">
+                            Contact Directly
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider my-10"></div>
+
+        <!-- Regular Creator Cards -->
+        <div class="space-y-6">
+            <!-- Creator Card 1 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 card-hover">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="flex gap-4">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-indigo-500 rounded-2xl flex items-center justify-center">
+                            <span class="text-2xl">💻</span>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-xl mb-1">Jordan Codes</h3>
+                            <p class="text-sm text-gray-500 mb-2">Tech & Productivity</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-xs font-semibold">YouTube</span>
+                                <span class="px-3 py-1 bg-purple-50 text-purple-700 rounded-full text-xs font-semibold">Instagram</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="engagement-badge text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm mb-2 inline-block">
+                            4.5% Engagement
+                        </div>
+                        <div class="text-sm text-gray-500">12K followers</div>
+                    </div>
+                </div>
+                
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-4 py-4 mb-4 border-t border-gray-100">
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">85%</div>
+                        <div class="text-xs text-gray-500">Response Rate</div>
+                    </div>
+                    <div class="text-center border-l border-r border-gray-100">
+                        <div class="text-lg font-bold text-gray-900">$150</div>
+                        <div class="text-xs text-gray-500">Avg Price</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">24</div>
+                        <div class="text-xs text-gray-500">Campaigns</div>
+                    </div>
+                </div>
+                
+                <a href="profile.html" class="block w-full text-center bg-gray-50 hover:bg-indigo-50 py-3 rounded-xl font-semibold text-gray-700 hover:text-indigo-600 transition-all">
+                    View Full Profile
+                </a>
+            </div>
+
+            <!-- Creator Card 2 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 card-hover">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="flex gap-4">
+                        <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-rose-500 rounded-2xl flex items-center justify-center">
+                            <span class="text-2xl">🍳</span>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-xl mb-1">Sarah's Kitchen</h3>
+                            <p class="text-sm text-gray-500 mb-2">Food & Recipes</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-red-50 text-red-700 rounded-full text-xs font-semibold">TikTok</span>
+                                <span class="px-3 py-1 bg-purple-50 text-purple-700 rounded-full text-xs font-semibold">Instagram</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="engagement-badge text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm mb-2 inline-block">
+                            6.8% Engagement
+                        </div>
+                        <div class="text-sm text-gray-500">45K followers</div>
+                    </div>
+                </div>
+                
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-4 py-4 mb-4 border-t border-gray-100">
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">92%</div>
+                        <div class="text-xs text-gray-500">Response Rate</div>
+                    </div>
+                    <div class="text-center border-l border-r border-gray-100">
+                        <div class="text-lg font-bold text-gray-900">$320</div>
+                        <div class="text-xs text-gray-500">Avg Price</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">38</div>
+                        <div class="text-xs text-gray-500">Campaigns</div>
+                    </div>
+                </div>
+                
+                <a href="profile.html" class="block w-full text-center bg-gray-50 hover:bg-indigo-50 py-3 rounded-xl font-semibold text-gray-700 hover:text-indigo-600 transition-all">
+                    View Full Profile
+                </a>
+            </div>
+
+            <!-- Creator Card 3 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 card-hover">
+                <div class="flex justify-between items-start mb-6">
+                    <div class="flex gap-4">
+                        <div class="w-16 h-16 bg-gradient-to-br from-amber-400 to-orange-500 rounded-2xl flex items-center justify-center">
+                            <span class="text-2xl">🏋️</span>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-xl mb-1">FitWithMike</h3>
+                            <p class="text-sm text-gray-500 mb-2">Fitness & Wellness</p>
+                            <div class="flex gap-2">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 rounded-full text-xs font-semibold">YouTube</span>
+                                <span class="px-3 py-1 bg-red-50 text-red-700 rounded-full text-xs font-semibold">TikTok</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="engagement-badge text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-sm mb-2 inline-block">
+                            5.2% Engagement
+                        </div>
+                        <div class="text-sm text-gray-500">28K followers</div>
+                    </div>
+                </div>
+                
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-3 gap-4 py-4 mb-4 border-t border-gray-100">
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">78%</div>
+                        <div class="text-xs text-gray-500">Response Rate</div>
+                    </div>
+                    <div class="text-center border-l border-r border-gray-100">
+                        <div class="text-lg font-bold text-gray-900">$200</div>
+                        <div class="text-xs text-gray-500">Avg Price</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-lg font-bold text-gray-900">31</div>
+                        <div class="text-xs text-gray-500">Campaigns</div>
+                    </div>
+                </div>
+                
+                <a href="profile.html" class="block w-full text-center bg-gray-50 hover:bg-indigo-50 py-3 rounded-xl font-semibold text-gray-700 hover:text-indigo-600 transition-all">
+                    View Full Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Load More -->
+        <div class="text-center mt-12">
+            <button class="px-8 py-3 bg-white border-2 border-gray-200 rounded-xl font-semibold text-gray-700 hover:border-indigo-600 hover:text-indigo-600 transition-all">
+                Load More Creators
+            </button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-200 py-12 mt-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="font-display font-black text-2xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent mb-4">
+                PitchMatch
+            </div>
+            <p class="text-gray-600 text-sm">© 2024 PitchMatch. Empowering direct creator collaborations.</p>
+        </div>
+    </footer>
+</body>
+</html>
